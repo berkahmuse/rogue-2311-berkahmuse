@@ -1,6 +1,8 @@
 # ❀ Clockwork Garden — a roguelike deckbuilder
 
-[![make.fun bounty](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![make.fun bounty](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/c/best-roguelike-deckbuilder-game-20261212-1600)
+[![make.fun rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/berkahmuse/rogue-2311-berkahmuse/rank.svg)](https://make.fun/c/best-roguelike-deckbuilder-game-20261212-1600)
+[![make.fun reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/berkahmuse/rogue-2311-berkahmuse/reward.svg)](https://make.fun/c/best-roguelike-deckbuilder-game-20261212-1600)
 
 **Bounty:** [Best roguelike deckbuilder game](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600) on make.fun
 
